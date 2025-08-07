@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>App Citas - Salón</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Bienvenido a la App de Citas</h1>
+  <p>Aquí podrás agendar tu cita para el salón de belleza o barbería.</p>
+</body>
+</html>
+
